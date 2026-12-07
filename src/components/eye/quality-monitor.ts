@@ -1,6 +1,8 @@
 export type QualityAction = "reduce" | "give-up";
 
 const SLOW_FRAME_MS = 28;
+/** Well above 33ms: phones saving battery run everything at 30 frames a second. */
+const UNUSABLE_FRAME_MS = 66;
 const WINDOW_MS = 2000;
 /** Shader compilation and page load make the first frames slow everywhere. */
 const WARM_UP_FRAMES = 10;
@@ -9,7 +11,7 @@ const MAX_FRAME_MS = 250;
 
 /**
  * Watches frame times. When they average over 28ms for 2s it asks to reduce the
- * quality, and if the next 2s are no better, to give up on 3D.
+ * quality. If they average over 66ms for 2s after that, to give up on 3D.
  */
 export function createQualityMonitor() {
   let warmUp = WARM_UP_FRAMES;
@@ -31,7 +33,7 @@ export function createQualityMonitor() {
     frames = 0;
     total = 0;
     if (average <= SLOW_FRAME_MS) return null;
-    if (reduced) return "give-up";
+    if (reduced) return average > UNUSABLE_FRAME_MS ? "give-up" : null;
 
     reduced = true;
     warmUp = WARM_UP_FRAMES;

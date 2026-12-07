@@ -10,12 +10,12 @@ export type EyePose = {
 };
 
 /**
- * The pose in the approved design. The poster shows it and the 3D eye starts in
+ * Looking at the visitor. The poster shows it and the 3D eye starts in
  * it, so one can fade into the other: re-run `npm run eye:poster` if it changes.
  */
 export const INITIAL_POSE: EyePose = {
-  yaw: 0.32,
-  pitch: -0.03,
+  yaw: 0,
+  pitch: 0,
   pupil: 1,
   lid: 0,
 };

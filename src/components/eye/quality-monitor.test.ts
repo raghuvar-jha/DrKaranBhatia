@@ -21,8 +21,12 @@ describe("createQualityMonitor", () => {
     const sample = createQualityMonitor();
     expect(run(sample, 40, 59)).toEqual([]); // 10 to warm up, 49 × 40ms
     expect(run(sample, 40, 1)).toEqual(["reduce"]);
-    expect(run(sample, 40, 59)).toEqual([]);
-    expect(run(sample, 40, 1)).toEqual(["give-up"]);
+    expect(run(sample, 80, 34)).toEqual([]); // 10 to warm up, 24 × 80ms
+    expect(run(sample, 80, 1)).toEqual(["give-up"]);
+  });
+
+  it("doesn't give up at 30 frames a second", () => {
+    expect(run(createQualityMonitor(), 34, 5000)).toEqual(["reduce"]);
   });
 
   it("stays at reduced quality when that helps", () => {

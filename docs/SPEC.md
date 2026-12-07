@@ -174,7 +174,7 @@ public/images/eye-poster.webp   # transparent pre-render (generate with scripts/
 - `renderer.setPixelRatio(Math.min(devicePixelRatio, isMobile ? 1.5 : 2))`.
 - Render loop runs only while visible (IntersectionObserver) and `document.visibilityState === "visible"`.
 - Stop rendering when the eye is still (no input, no blink, current ≈ target) and restart on change, to save battery.
-- If average frame time > 28ms for 2s, drop pixel ratio to 1; if still slow, switch to static poster.
+- If average frame time > 28ms for 2s, drop pixel ratio to 1; if still over 66ms, switch to static poster (not at 33ms: battery savers cap phones at 30fps).
 - Dispose geometry, materials, textures and renderer on unmount.
 - The canvas fades in over the poster (`opacity 0 → 1`, 400ms) only after the first frame renders.
 

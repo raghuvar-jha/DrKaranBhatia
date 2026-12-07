@@ -3,6 +3,8 @@ import { redirects } from "./src/lib/redirects";
 import { securityHeaders } from "./src/lib/security-headers";
 
 const nextConfig: NextConfig = {
+  // Lets a phone on the same Wi-Fi run the dev server's scripts.
+  allowedDevOrigins: ["192.168.*.*", "10.*.*.*"],
   poweredByHeader: false,
   // Ours are in lib/redirects.ts.
   skipTrailingSlashRedirect: true,
