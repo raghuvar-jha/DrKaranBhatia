@@ -1,0 +1,68 @@
+[
+  {
+    "title": "All About Cataract",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=hptCHj5xLXI",
+    "thumbnailUrl": "/images/videos/hptCHj5xLXI.webp",
+    "order": 1
+  },
+  {
+    "title": "Diabetic Retinopathy",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=ZN1Fye-bnTM",
+    "thumbnailUrl": "/images/videos/ZN1Fye-bnTM.webp",
+    "order": 2
+  },
+  {
+    "title": "What is Keratoconus?",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=lPUTizPPdj8",
+    "thumbnailUrl": "/images/videos/lPUTizPPdj8.webp",
+    "order": 3
+  },
+  {
+    "title": "What is Glaucoma (Kala Motia)?",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=9HHjVhitk1I",
+    "thumbnailUrl": "/images/videos/9HHjVhitk1I.webp",
+    "order": 4
+  },
+  {
+    "title": "Refractive Surgery: Contoura Vision, LASIK and Phakic IOL",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=CZxffn-BI8g",
+    "thumbnailUrl": "/images/videos/CZxffn-BI8g.webp",
+    "order": 5
+  },
+  {
+    "title": "Phacoemulsification in Mature Cataract (surgery footage)",
+    "platform": "youtube",
+    "url": "https://www.youtube.com/watch?v=-qpr6Af1Py4",
+    "isPublished": false,
+    "order": 6
+  },
+  {
+    "title": "Vision Care Moments 1",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DVX_gmaDS4q/",
+    "order": 7
+  },
+  {
+    "title": "Vision Care Moments 2",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DVVJM8KgIX_/",
+    "order": 8
+  },
+  {
+    "title": "Vision Care Moments 3",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DTvZzmsD2Th/",
+    "order": 9
+  },
+  {
+    "title": "Vision Care Moments 4",
+    "platform": "instagram",
+    "url": "https://www.instagram.com/reel/DXUrEirD005/",
+    "order": 10
+  }
+]

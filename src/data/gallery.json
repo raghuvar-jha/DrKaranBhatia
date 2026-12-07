@@ -1,0 +1,37 @@
+[
+  {
+    "title": "ACOIN Oration Award",
+    "imageUrl": "/images/awards/acoin-oration.webp",
+    "alt": "Dr. Karan Bhatia at the ACOIN Oration Award presentation in Kolkata",
+    "category": "awards",
+    "order": 1
+  },
+  {
+    "title": "ACOIN plaque",
+    "imageUrl": "/images/awards/acoin-plaque.webp",
+    "alt": "Dr. Karan Bhatia receiving the ACOIN plaque on stage in Kolkata",
+    "category": "awards",
+    "order": 2
+  },
+  {
+    "title": "ACOIN certificate",
+    "imageUrl": "/images/awards/acoin-certificate.webp",
+    "alt": "Dr. Karan Bhatia receiving the ACOIN certificate on stage in Kolkata",
+    "category": "awards",
+    "order": 3
+  },
+  {
+    "title": "AIOS IJO Silver Award, AIOC 2022",
+    "imageUrl": "/images/awards/aios-ijo-silver.webp",
+    "alt": "Dr. Karan Bhatia on stage for the AIOS IJO Silver Award in Mumbai",
+    "category": "events",
+    "order": 4
+  },
+  {
+    "title": "Film festival, AIOC 2022",
+    "imageUrl": "/images/awards/aioc-film-festival.webp",
+    "alt": "Dr. Karan Bhatia on stage for the film festival award in Mumbai",
+    "category": "events",
+    "order": 5
+  }
+]

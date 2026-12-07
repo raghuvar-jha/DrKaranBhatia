@@ -1,0 +1,34 @@
+{
+  "primaryPhone": "9456040399",
+  "landline": "0121-2631335",
+  "email": "drkaranbhatia.eye@gmail.com",
+  "whatsapp": "9456040399",
+  "socials": {
+    "instagram": "TODO_VERIFY",
+    "facebook": "TODO_VERIFY",
+    "youtube": "TODO_VERIFY",
+    "x": "TODO_VERIFY"
+  },
+  "stats": [
+    {
+      "label": "Years of clinical expertise",
+      "value": "15",
+      "suffix": "+"
+    },
+    {
+      "label": "Successful eye surgeries",
+      "value": "45,000",
+      "suffix": "+"
+    },
+    {
+      "label": "Cataract surgeries",
+      "value": "30,000",
+      "suffix": "+"
+    },
+    {
+      "label": "Corneal transplant procedures",
+      "value": "1,500",
+      "suffix": "+"
+    }
+  ]
+}

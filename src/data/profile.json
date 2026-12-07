@@ -1,0 +1,47 @@
+{
+  "training": [
+    {
+      "title": "MBBS",
+      "place": "Manipal College of Medical Sciences",
+      "detail": "With internship"
+    },
+    {
+      "years": "2011–2013",
+      "title": "DOMS",
+      "place": "Regional Institute of Ophthalmology, Sitapur Eye Hospital",
+      "detail": "Dr. M. K. Mehray Award (gold medal equivalent)"
+    },
+    {
+      "years": "2014–2016",
+      "title": "DNB",
+      "place": "Aravind Eye Hospital, Puducherry",
+      "detail": "National Board of Examinations"
+    },
+    {
+      "years": "2016",
+      "title": "Short-term Fellowship in Phacoemulsification",
+      "place": "Apollo Hospital, Hyderabad"
+    },
+    {
+      "years": "2016–2017",
+      "title": "Fellowship in Cornea, Phacoemulsification & Refractive Surgery",
+      "place": "M.M. Joshi Eye Institute, Hubli",
+      "detail": "Under Dr. K. V. Satyamurthy and Dr. R. Krishnaprasad"
+    },
+    {
+      "years": "2021",
+      "title": "Lamellar Corneal Surgery Course",
+      "place": "Under Dr. Rajesh Fogla",
+      "detail": "DALK, DSEK/DSAEK and DMEK"
+    }
+  ],
+  "memberships": [
+    "All India Ophthalmological Society",
+    "Cornea Society of India",
+    "Delhi Ophthalmological Society",
+    "UP State Ophthalmological Society",
+    "Indian Society of Keratorefractive Surgeons",
+    "Karnataka Ophthalmological Society",
+    "International Society of Manual Small Incision Cataract Surgery"
+  ]
+}

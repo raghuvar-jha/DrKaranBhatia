@@ -1,0 +1,75 @@
+[
+  {
+    "question": "How do I book an appointment?",
+    "answer": "Fill in the booking form on this website, call +91 94560 40399 or send us a WhatsApp message on the same number.",
+    "category": "appointments",
+    "order": 1
+  },
+  {
+    "question": "Is my appointment confirmed once I send the form?",
+    "answer": "Not yet. The form sends us a request, and our team will call you to confirm the date and time.",
+    "category": "appointments",
+    "order": 2
+  },
+  {
+    "question": "Which clinic should I visit?",
+    "answer": "Choose whichever is nearest to you. There are two clinics in Meerut, Manaktala Eye & Maternity Home (the main clinic) and Drishti Eye Foundation, and Dr. Karan Bhatia also visits Lucknow and Gorakhpur once a month.",
+    "category": "appointments",
+    "order": 3
+  },
+  {
+    "question": "When does Dr. Karan Bhatia visit Lucknow and Gorakhpur?",
+    "answer": "Once a month. Please call to confirm the next date: 73111 23465 for Swarn Jyoti Eye Hospital in Lucknow, or 70812 31047 for Sri Sai Netralaya in Gorakhpur.",
+    "category": "appointments",
+    "order": 4
+  },
+  {
+    "question": "What is the treatment for cataract?",
+    "answer": "Surgery is the only way to treat a cataract. The latest technique is phacoemulsification (MICS), where ultrasonic vibrations break up and remove the lens, and a foldable intra-ocular lens (IOL) is implanted. The patient is discharged the same day.",
+    "category": "cataract",
+    "isPublished": false,
+    "order": 5
+  },
+  {
+    "question": "Can keratoconus damage vision?",
+    "answer": "Untreated keratoconus can lead to permanent vision loss. The changes to the cornea make it difficult for the eye to focus with or without eyeglasses or standard soft contact lenses.",
+    "category": "cornea",
+    "isPublished": false,
+    "order": 6
+  },
+  {
+    "question": "How do you repair cornea damage?",
+    "answer": "If the damage to your cornea can't be repaired, doctors can remove the damaged part and replace it with healthy corneal tissue from a donor. As an alternative, a damaged cornea can be replaced with an artificial one, called a keratoprosthesis (KPro).",
+    "category": "cornea",
+    "isPublished": false,
+    "order": 7
+  },
+  {
+    "question": "How is Contoura LASIK done?",
+    "answer": "With Contoura Vision, at least 22,000 points of the cornea are mapped and analysed by computer. An individualised treatment plan is made, and the laser applies it to the cornea.",
+    "category": "lasik",
+    "isPublished": false,
+    "order": 8
+  },
+  {
+    "question": "How are dry eyes treated?",
+    "answer": "The goal of treatment is to provide moisture to the eye's surface and relieve any gland blockage. Treatment may include prescription eye drops or oral medication, tear duct plugs and special contact lenses.",
+    "category": "general",
+    "isPublished": false,
+    "order": 9
+  },
+  {
+    "question": "What are the symptoms of diabetic retinopathy?",
+    "answer": "Most commonly there are no symptoms. There can be gradually worsening vision, sudden vision loss, floaters, blurred or patchy vision, eye pain or redness, or difficulty seeing in the dark.",
+    "category": "general",
+    "isPublished": false,
+    "order": 10
+  },
+  {
+    "question": "What happens in a glaucoma clinic?",
+    "answer": "Tests show whether the optic nerve is damaged. They include an angle test, corneal thickness test, dilated eye exam, eye pressure check, optic nerve imaging and visual field testing.",
+    "category": "general",
+    "isPublished": false,
+    "order": 11
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "cataract-surgery",
+    "title": "Cataract Surgery",
+    "icon": "ScanEye",
+    "imageUrl": "/images/services/cataract-surgery.webp",
+    "shortDescription": "Advanced premium cataract surgery (MICS, phacoemulsification, MSICS), with no injection.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "MICS",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Phacoemulsification",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "MSICS",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "No-injection (topical anaesthesia) surgery",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Premium and toric IOLs",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Secondary and scleral-fixated IOL",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 1
+  },
+  {
+    "slug": "keratoconus",
+    "title": "Keratoconus Management",
+    "icon": "Eye",
+    "imageUrl": "/images/services/keratoconus.webp",
+    "shortDescription": "Collagen cross-linking, laser-based cross-linking (TCAT, TREK) and contact lenses.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "Collagen cross-linking (C3R)",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Laser-assisted cross-linking (TCAT, TREK)",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Specialty contact lenses",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 2
+  },
+  {
+    "slug": "cornea-clinic",
+    "title": "Cornea Clinic",
+    "icon": "CircleDot",
+    "imageUrl": "/images/services/cornea-clinic.webp",
+    "shortDescription": "Corneal transplantation (PK, DSEK, DMEK, DALK), infections, ulcers and other corneal diseases.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "PK",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "DSEK",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "DMEK",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "DALK",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Corneal infections and ulcers",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 3
+  },
+  {
+    "slug": "lasik-refractive",
+    "title": "Contoura LASIK & Glass Removal",
+    "icon": "Glasses",
+    "imageUrl": "/images/services/lasik-refractive.webp",
+    "shortDescription": "Spectacle-removal surgery and phakic IOL (ICL, IPCL).",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "Contoura LASIK",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Spectacle-removal surgery",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Phakic IOL (ICL, IPCL)",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 4
+  },
+  {
+    "slug": "dry-eye",
+    "title": "Dry Eye Clinic",
+    "icon": "Droplet",
+    "imageUrl": "/images/services/dry-eye.webp",
+    "shortDescription": "Complete evaluation and management of dry eye disorders.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": ["TODO_VERIFY"],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 5
+  },
+  {
+    "slug": "diabetic-eye-care",
+    "title": "Diabetic Retinopathy",
+    "icon": "Droplets",
+    "imageUrl": "/images/services/diabetic-eye-care.webp",
+    "shortDescription": "Retina examination, OCT, fundus photography and intravitreal injections.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "Retina exam",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "OCT",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Fundus photography",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Intravitreal injections",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 6
+  },
+  {
+    "slug": "glaucoma",
+    "title": "Glaucoma Clinic",
+    "icon": "Gauge",
+    "imageUrl": "/images/services/glaucoma.webp",
+    "shortDescription": "Diagnosis and long-term management of glaucoma.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": ["TODO_VERIFY"],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 7
+  },
+  {
+    "slug": "oculoplasty",
+    "title": "Oculoplasty",
+    "icon": "ScanEye",
+    "imageUrl": "/images/services/oculoplasty.webp",
+    "shortDescription": "DCR, entropion management and punctal plugs.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": [
+      {
+        "name": "DCR",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Entropion management",
+        "description": "TODO_VERIFY"
+      },
+      {
+        "name": "Punctal plugs",
+        "description": "TODO_VERIFY"
+      }
+    ],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 8
+  },
+  {
+    "slug": "neuro-ophthalmology",
+    "title": "Neuro Ophthalmology",
+    "icon": "Brain",
+    "imageUrl": "/images/services/neuro-ophthalmology.webp",
+    "shortDescription": "Diagnosis and advanced treatment of optic nerve and brain-related vision disorders.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": ["TODO_VERIFY"],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": true,
+    "order": 9
+  },
+  {
+    "slug": "refraction",
+    "title": "Refraction & Eye Check-up",
+    "icon": "Eye",
+    "shortDescription": "Accurate vision testing and spectacle prescriptions.",
+    "heroDescription": "TODO_VERIFY",
+    "overview": "TODO_VERIFY",
+    "symptoms": ["TODO_VERIFY"],
+    "treatments": ["TODO_VERIFY"],
+    "procedureSteps": ["TODO_VERIFY"],
+    "recovery": "TODO_VERIFY",
+    "faqs": ["TODO_VERIFY"],
+    "featuredOnHome": false,
+    "order": 10
+  }
+]

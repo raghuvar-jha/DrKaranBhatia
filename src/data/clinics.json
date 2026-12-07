@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "manaktala",
+    "name": "Manaktala Eye & Maternity Home",
+    "city": "Meerut",
+    "address": "110 Arya Nagar, Sardhana Rd, Kanker Khera, Meerut Cantt, Meerut, UP 250001",
+    "mapUrl": "TODO_VERIFY",
+    "mapEmbedUrl": "TODO_VERIFY",
+    "phones": ["9456040399", "0121-2631335"],
+    "schedule": [
+      {
+        "day": 1,
+        "sessions": [
+          {
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "start": "14:30",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "day": 2,
+        "sessions": [
+          {
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "sessions": [
+          {
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "start": "14:30",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "day": 4,
+        "sessions": [
+          {
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "sessions": [
+          {
+            "start": "09:00",
+            "end": "10:30"
+          },
+          {
+            "start": "14:30",
+            "end": "16:00"
+          }
+        ]
+      },
+      {
+        "day": 6,
+        "sessions": [
+          {
+            "start": "10:00",
+            "end": "16:00"
+          }
+        ]
+      }
+    ],
+    "isPrimary": true,
+    "order": 1
+  },
+  {
+    "slug": "drishti",
+    "name": "Drishti Eye Foundation",
+    "city": "Meerut",
+    "address": "3rd Floor, near Bacha Park, Meerut",
+    "mapUrl": "TODO_VERIFY",
+    "mapEmbedUrl": "TODO_VERIFY",
+    "phones": ["9456040499"],
+    "schedule": [
+      {
+        "day": 1,
+        "sessions": [
+          {
+            "start": "10:30",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "day": 3,
+        "sessions": [
+          {
+            "start": "10:30",
+            "end": "14:00"
+          }
+        ]
+      },
+      {
+        "day": 5,
+        "sessions": [
+          {
+            "start": "10:30",
+            "end": "14:00"
+          }
+        ]
+      }
+    ],
+    "order": 2
+  },
+  {
+    "slug": "swarn-jyoti",
+    "name": "Swarn Jyoti Eye Hospital",
+    "city": "Lucknow",
+    "address": "A 1/22, First Floor, Aliganj Square, Sector B, Aliganj, Lucknow",
+    "mapUrl": "TODO_VERIFY",
+    "mapEmbedUrl": "TODO_VERIFY",
+    "phones": ["7311123465"],
+    "visitFrequency": "Once a month — call to confirm",
+    "order": 3
+  },
+  {
+    "slug": "sri-sai",
+    "name": "Sri Sai Netralaya",
+    "city": "Gorakhpur",
+    "address": "Tagore Town, 10 Number Boring, Sonauli Rd, Gorakhpur",
+    "mapUrl": "TODO_VERIFY",
+    "mapEmbedUrl": "TODO_VERIFY",
+    "phones": ["7081231047"],
+    "visitFrequency": "Once a month — call to confirm",
+    "order": 4
+  }
+]

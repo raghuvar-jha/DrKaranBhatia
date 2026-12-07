@@ -1,7 +1,17 @@
 import type { NextConfig } from "next";
+import { redirects } from "./src/lib/redirects";
+import { securityHeaders } from "./src/lib/security-headers";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  poweredByHeader: false,
+  // Ours are in lib/redirects.ts.
+  skipTrailingSlashRedirect: true,
+  // Read when a picture for a shared link is drawn.
+  outputFileTracingIncludes: {
+    "/**/opengraph-image*": ["./src/assets/og/*.png"],
+  },
+  redirects: async () => redirects,
+  headers: async () => [{ source: "/:path*", headers: securityHeaders }],
   experimental: {
     agentFeedback: true,
   },

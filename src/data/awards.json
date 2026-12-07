@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Dr. Samir Kumar Ghosh Endowment ACOIN Oration Award",
+    "organisation": "Association of Community Ophthalmologists of India",
+    "year": 2022,
+    "description": "Presented by the West Bengal State Chapter in Kolkata, in recognition of community eye health care services for the people of Uttar Pradesh.",
+    "imageUrl": "/images/awards/acoin-oration.webp",
+    "order": 1
+  },
+  {
+    "title": "AIOS IJO Silver Award",
+    "organisation": "All India Ophthalmological Society",
+    "year": 2022,
+    "description": "For the MYX sclera-fixated IOL technique, published in the Indian Journal of Ophthalmology.",
+    "imageUrl": "/images/awards/aios-ijo-silver.webp",
+    "order": 2
+  },
+  {
+    "title": "Film Festival Award, AIOC 2022",
+    "organisation": "All India Ophthalmological Society",
+    "year": 2022,
+    "description": "Runner-up in the New Technique category at the society's film festival (FIFA 2022), for a film of a DSEK corneal transplant with a sclera-fixated IOL.",
+    "imageUrl": "/images/awards/aioc-film-festival.webp",
+    "order": 3
+  }
+]

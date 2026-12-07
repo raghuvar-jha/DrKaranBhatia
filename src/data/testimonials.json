@@ -1,0 +1,68 @@
+[
+  {
+    "name": "Simran Kaur",
+    "treatment": "Cataract surgery",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "I had cataract surgery done by Dr Karan Bhatia and the results were amazing. The staff was very supportive and professional. Highly recommended for eye care treatments.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 1,
+    "photoUrl": "/images/patients/simran-kaur.webp"
+  },
+  {
+    "name": "Anjali Mehta",
+    "treatment": "Retina treatment",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "One of the best eye specialists I have visited. Dr Karan explained everything clearly and treated me with great care. The clinic atmosphere is modern and comfortable.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 2,
+    "photoUrl": "/images/patients/anjali-mehta.webp"
+  },
+  {
+    "name": "Vinita Singh",
+    "treatment": "Aurolab Aurovue Toric",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "I had Aurolab Aurovue Toric Lens Implantation performed by Dr Karan Bhatia and the results were outstanding. My blurred vision and cylindrical power issues improved dramatically after the surgery.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 3,
+    "photoUrl": "/images/patients/vinita-singh.webp"
+  },
+  {
+    "name": "Archana Tomar",
+    "treatment": "Cornea transplant",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "I underwent Cornea Transplant surgery under Dr Karan Bhatia and the experience was truly life changing. Before the treatment, my vision was severely affected and daily activities.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 4,
+    "photoUrl": "/images/patients/archana-tomar.webp"
+  },
+  {
+    "name": "Vikram Singh",
+    "treatment": "Eye check-up",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "Excellent doctor with advanced technology and genuine consultation. I truly appreciate the professionalism and quality treatment I received.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 5,
+    "photoUrl": "/images/patients/vikram-singh.webp"
+  },
+  {
+    "name": "Priya Sharma",
+    "treatment": "LASIK",
+    "city": "TODO_VERIFY",
+    "rating": 5,
+    "quote": "Dr Karan Bhatia provided exceptional care throughout my LASIK surgery. The entire process was smooth and painless. My vision is now crystal clear and I feel more confident than ever.",
+    "consentOnFile": false,
+    "isPublished": false,
+    "order": 6,
+    "photoUrl": "TODO_VERIFY"
+  }
+]
