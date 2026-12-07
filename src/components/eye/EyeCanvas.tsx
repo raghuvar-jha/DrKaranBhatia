@@ -49,7 +49,7 @@ export type EyeCanvasProps = {
 /**
  * The 3D eye. Pulls in three.js, so load it with next/dynamic and `ssr: false`.
  * Fills its wrapper, which starts transparent and fades in after the first frame.
- * Touches are followed inside the nearest `data-eye-touch` ancestor.
+ * The nearest `data-eye-touch` ancestor is where touches count as playing with it.
  */
 export default function EyeCanvas({
   pose,

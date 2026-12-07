@@ -1,11 +1,13 @@
-import type { EyeController } from "./eye-controller";
+import { gazeForTouch, type EyeController } from "./eye-controller";
 
 /**
  * Feeds mouse and touch input to the controller. Returns a function that stops.
  *
- * A mouse is followed anywhere on the page. A finger is only followed inside
- * `touchArea`, which needs `touch-action: pan-y` so that dragging sideways moves
- * the eye and dragging up or down still scrolls.
+ * Both are followed anywhere on the page. Touches inside `touchArea` also count
+ * as playing with the eye.
+ *
+ * Fingers use touch events, because pointer events stop as soon as the browser
+ * starts to scroll: the eye would lose a thumb that moves up or down.
  */
 export function attachEyeInput({
   controller,
@@ -44,27 +46,55 @@ export function attachEyeInput({
     if (event.pointerType === "mouse") controller.release();
   }
 
-  // ---------- touch and pen ----------
+  // ---------- touch ----------
 
-  let finger: number | null = null;
+  let finger: {
+    id: number;
+    /**
+     * The eye when the finger landed. While scrolling, the eye moves along with
+     * the finger, so compared to where it is now the finger would stand still.
+     */
+    box: DOMRect;
+  } | null = null;
 
-  function onTouchStart(event: PointerEvent) {
-    if (event.pointerType === "mouse" || !event.isPrimary) return;
-    finger = event.pointerId;
-    controller.touch(locate(event).gaze);
-    controller.tap();
-    onInteract();
+  function follow({ clientX, clientY }: Touch, box: DOMRect) {
+    const radius = box.width / 2;
+    if (radius === 0) return;
+    controller.touch(
+      gazeForTouch(
+        (clientX - box.left) / radius - 1,
+        (clientY - box.top) / radius - 1,
+      ),
+    );
   }
 
-  function onTouchMove(event: PointerEvent) {
-    if (event.pointerId === finger) controller.touch(locate(event).gaze);
+  function findFinger(touches: TouchList) {
+    return Array.from(touches).find(
+      ({ identifier }) => identifier === finger?.id,
+    );
   }
 
-  // Also runs when the browser takes over the gesture to scroll.
-  function onTouchEnd(event: PointerEvent) {
-    if (event.pointerId !== finger) return;
+  function onTouchStart(event: TouchEvent) {
+    if (event.touches.length > 1) return; // already following the first
+    const touch = event.touches[0];
+    finger = { id: touch.identifier, box: eye.getBoundingClientRect() };
+    follow(touch, finger.box);
+
+    if (event.target instanceof Node && touchArea.contains(event.target)) {
+      controller.tap();
+      onInteract();
+    }
+  }
+
+  function onTouchMove(event: TouchEvent) {
+    const touch = findFinger(event.touches);
+    if (touch && finger) follow(touch, finger.box);
+  }
+
+  function onTouchEnd(event: TouchEvent) {
+    if (!findFinger(event.changedTouches)) return;
     finger = null;
-    controller.release();
+    controller.lift();
   }
 
   const abort = new AbortController();
@@ -73,10 +103,10 @@ export function attachEyeInput({
 
   window.addEventListener("pointermove", onMouseMove, options);
   root.addEventListener("pointerleave", onMouseLeave, options);
-  touchArea.addEventListener("pointerdown", onTouchStart, options);
-  touchArea.addEventListener("pointermove", onTouchMove, options);
-  touchArea.addEventListener("pointerup", onTouchEnd, options);
-  touchArea.addEventListener("pointercancel", onTouchEnd, options);
+  window.addEventListener("touchstart", onTouchStart, options);
+  window.addEventListener("touchmove", onTouchMove, options);
+  window.addEventListener("touchend", onTouchEnd, options);
+  window.addEventListener("touchcancel", onTouchEnd, options);
 
   return () => abort.abort();
 }

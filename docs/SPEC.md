@@ -164,7 +164,7 @@ public/images/eye-poster.webp   # transparent pre-render (generate with scripts/
 - Input priority: hotspot focus > active pointer/touch > device tilt (if enabled) > idle saccades.
 - Clamp yaw ±0.55, pitch ±0.40.
 - Pointer: `pointermove` on `window` (passive), mapped relative to the eye's centre.
-- Touch: `pointerdown/move` on the hero only, with `touch-action: pan-y` so vertical page scroll still works. Horizontal drag moves the gaze.
+- Touch: passive touch events anywhere on the page (pointer events are cancelled once a scroll starts), so the gaze follows the finger in every direction while vertical page scroll still works. `touch-action: pan-y` around the eye. A tap holds the gaze for 0.8s.
 - Tilt: listen to `deviceorientation` on touch devices as soon as the eye is live (on iOS, after `DeviceOrientationEvent.requestPermission()` on the first tap on the eye). Map gamma/beta to yaw/pitch with smoothing.
 - Idle: after 3s with no input, schedule saccades with random 1.5–4s holds.
 - Blink: random 4–7s; 15% chance of a double blink. Skip blinking while a hotspot is focused.

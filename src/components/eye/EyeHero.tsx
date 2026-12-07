@@ -65,16 +65,24 @@ function Backdrop() {
             className="stroke-primary-500/30"
           />
           <circle
-            data-eye-ring="dashed"
-            r="260"
-            strokeDasharray="4 4"
-            className="stroke-primary-500/30 motion-safe:animate-[spin_90s_linear_infinite]"
-          />
-          <circle
             data-eye-ring="solid"
             pathLength={1}
             r="305"
             className="stroke-primary-200/50"
+          />
+        </svg>
+        {/* On its own, so that it spins on the GPU: a shape spinning inside an
+            SVG is repainted every frame, which makes phones stutter. */}
+        <svg
+          viewBox="-310 -310 620 620"
+          fill="none"
+          className="absolute top-1/2 left-1/2 size-[155%] max-w-none -translate-1/2 motion-safe:animate-[spin_90s_linear_infinite]"
+        >
+          <circle
+            data-eye-ring="dashed"
+            r="260"
+            strokeDasharray="4 4"
+            className="stroke-primary-500/30"
           />
         </svg>
         <div className="absolute inset-0 motion-safe:animate-[spin_60s_linear_infinite]">

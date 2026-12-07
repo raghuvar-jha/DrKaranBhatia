@@ -22,6 +22,13 @@ export const GLANCE_LIMIT: Gaze = { yaw: 0.35, pitch: 0.22 };
 /** Covers 95% of the distance in 120ms. */
 const GLANCE_EASING = 0.34;
 
+/** Keeps up with a finger: covers 95% of the distance in under 200ms. */
+const TOUCH_EASING = 0.25;
+/** Seconds to keep looking where the finger lifted, so that a tap counts. */
+export const TOUCH_HOLD = 0.8;
+/** Finger distance from the eye's centre, in eye radii, that turns it 76%. */
+const TOUCH_REACH = 0.6;
+
 export const TREMOR = 0.01;
 
 export const PUPIL_NEAR = 0.8;
@@ -55,6 +62,8 @@ export function createEyeController({
   let tilt: Gaze | null = null;
   let pointer: { gaze: Gaze; distance?: number } | null = null;
   let touching = false;
+  /** When to stop looking where the finger lifted. */
+  let releaseAt: number | null = null;
   let lastInput = 0;
 
   /** Where to look when nothing else has a say. */
@@ -140,6 +149,14 @@ export function createEyeController({
     return 1;
   }
 
+  function release() {
+    pointer = null;
+    touching = false;
+    releaseAt = null;
+    resting = CENTRE;
+    noteInput();
+  }
+
   return {
     /** What the eye is following right now. */
     get source() {
@@ -152,23 +169,29 @@ export function createEyeController({
      */
     point(gaze: Gaze, distance: number) {
       pointer = { gaze: clampGaze(gaze), distance };
+      touching = false;
+      releaseAt = null;
       noteInput();
     },
 
-    /** Follow a finger until release(). */
+    /** Follow a finger until lift(). */
     touch(gaze: Gaze) {
       pointer = { gaze: clampGaze(gaze) };
       touching = true;
+      releaseAt = null;
       noteInput();
     },
 
-    /** The finger lifted, or the mouse left the window: back to the centre. */
-    release() {
-      pointer = null;
+    /** The finger lifted: back to the centre after a moment. */
+    lift() {
+      if (!touching) return;
       touching = false;
-      resting = CENTRE;
+      releaseAt = time + TOUCH_HOLD;
       noteInput();
     },
+
+    /** The mouse left the window: back to the centre. */
+    release,
 
     /** Look at the visitor unless there's something to follow. */
     recentre() {
@@ -198,10 +221,16 @@ export function createEyeController({
     /** Moves time on and returns the pose to draw. */
     update(seconds: number): EyePose {
       time += seconds;
+      if (releaseAt !== null && time >= releaseAt) release();
       const source = getSource();
       const gaze = getGaze(source);
       const glancing = source === "idle" && time - lastInput >= IDLE_AFTER;
-      const easing = glancing ? GLANCE_EASING : EASING;
+      const followingFinger = touching || releaseAt !== null;
+      const easing = followingFinger
+        ? TOUCH_EASING
+        : glancing
+          ? GLANCE_EASING
+          : EASING;
 
       current.yaw = ease(current.yaw, gaze.yaw, seconds, easing);
       current.pitch = ease(current.pitch, gaze.pitch, seconds, easing);
@@ -233,6 +262,17 @@ export function clampGaze(
     yaw: clamp(yaw, -limit.yaw, limit.yaw),
     pitch: clamp(pitch, -limit.pitch, limit.pitch),
   };
+}
+
+/**
+ * Looks at a finger `x` and `y` eye radii from the eye's centre. Near the centre
+ * the iris stays about under the finger; further out it keeps the direction.
+ */
+export function gazeForTouch(x: number, y: number): Gaze {
+  const distance = Math.hypot(x, y);
+  if (distance === 0) return CENTRE;
+  const turn = Math.tanh(distance / TOUCH_REACH) / distance;
+  return { yaw: x * turn * YAW_LIMIT, pitch: y * turn * PITCH_LIMIT };
 }
 
 /** How far the lids are closed, `seconds` into a blink. */

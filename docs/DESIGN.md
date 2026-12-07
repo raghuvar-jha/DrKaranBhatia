@@ -128,7 +128,7 @@ Cataract `ScanEye` · Cornea `CircleDot` · Keratoconus `Eye` · LASIK `Glasses`
 ### Behaviour (all smoothed with lerp ≈ 0.08 per frame)
 | Behaviour | Desktop | Mobile / touch |
 |---|---|---|
-| **Gaze follow** | follows the mouse anywhere on the page; yaw ±0.55 rad, pitch ±0.40 rad | follows the finger while touching/dragging on the hero; on release eases back to centre |
+| **Gaze follow** | follows the mouse anywhere on the page; yaw ±0.55 rad, pitch ±0.40 rad | follows the finger anywhere on the page, even while scrolling; 0.8s after release eases back to centre |
 | **Device tilt** | — | optional: gentle gaze from device orientation (`deviceorientation`). Always on, with no button. iOS needs permission, so the first tap on the eye asks for it; never prompt on load |
 | **Idle glances** | after 3s of no input, quick random glances (saccades) every 1.5–4s, each a ~120ms flick to a nearby point, then a hold | same; this is the main "alive" behaviour on mobile |
 | **Micro-tremor** | tiny constant noise (±0.01 rad) so it never looks frozen | same |

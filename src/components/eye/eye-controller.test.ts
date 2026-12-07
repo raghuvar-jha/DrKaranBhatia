@@ -4,10 +4,12 @@ import {
   blinkAt,
   clampGaze,
   createEyeController,
+  gazeForTouch,
   GLANCE_LIMIT,
   IDLE_AFTER,
   PITCH_LIMIT,
   pupilForDistance,
+  TOUCH_HOLD,
   TREMOR,
   tremorAt,
   YAW_LIMIT,
@@ -127,13 +129,54 @@ describe("priority", () => {
     expect(finger.source).toBe("pointer");
   });
 
-  it("eases back to the centre when the finger lifts", () => {
+  it("catches up with a finger within 0.2s", () => {
+    const controller = create();
+    controller.touch({ yaw: 0.5, pitch: -0.3 });
+    const pose = run(controller, 0.2);
+    expect(pose.yaw).toBeGreaterThan(0.45);
+    expect(pose.pitch).toBeLessThan(-0.26);
+  });
+
+  it("looks where a tap was, then eases back to the centre", () => {
     const controller = create();
     controller.touch({ yaw: 0.5, pitch: 0.3 });
-    run(controller, 1);
-    controller.release();
-    expect(run(controller, 0.05).yaw).toBeGreaterThan(0.3); // not a jump
+    run(controller, 0.05);
+    controller.lift();
+    expectGaze(run(controller, TOUCH_HOLD - 0.1), 0.5, 0.3);
+    expect(run(controller, 0.15).yaw).toBeGreaterThan(0.3); // not a jump
     expectGaze(run(controller, 1.5), 0, 0);
+  });
+
+  it("keeps following when the finger comes back", () => {
+    const controller = create();
+    controller.touch(gaze);
+    controller.lift();
+    run(controller, 0.1);
+    controller.touch({ yaw: -0.4, pitch: 0.2 });
+    expectGaze(run(controller, TOUCH_HOLD * 2), -0.4, 0.2);
+  });
+});
+
+describe("gazeForTouch", () => {
+  it("looks toward the finger in every direction, within the limits", () => {
+    for (const [x, y] of [
+      [0.3, 0.2],
+      [-0.5, 1],
+      [4, -3],
+      [-2, -0.1],
+    ]) {
+      const { yaw, pitch } = gazeForTouch(x, y);
+      expect(Math.sign(yaw)).toBe(Math.sign(x));
+      expect(Math.sign(pitch)).toBe(Math.sign(y));
+      expect(Math.abs(yaw)).toBeLessThanOrEqual(YAW_LIMIT);
+      expect(Math.abs(pitch)).toBeLessThanOrEqual(PITCH_LIMIT);
+      // Far away too: not stuck in a corner.
+      expect(yaw / YAW_LIMIT / (pitch / PITCH_LIMIT)).toBeCloseTo(x / y);
+    }
+  });
+
+  it("looks straight ahead at the centre", () => {
+    expect(gazeForTouch(0, 0)).toEqual({ yaw: 0, pitch: 0 });
   });
 });
 
